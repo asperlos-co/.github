@@ -1,8 +1,8 @@
 ﻿<div align="center">
   <a href="https://asperlos.ir/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/asperlos-co/.github/main/profile/assets/hero-dark.png">
-      <img src="https://raw.githubusercontent.com/asperlos-co/.github/main/profile/assets/hero-light.png" alt="Asperlos — sourcing, import and export for businesses. A trading company in Tehran, Iran." width="896">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/asperlos-co/.github/main/profile/assets/hero-map-dark.png">
+      <img src="https://raw.githubusercontent.com/asperlos-co/.github/main/profile/assets/hero-map-light.png" alt="Asperlos — sourcing, import and export for businesses. A trading company in Tehran, Iran, with a schematic map of supply routes from Russia and Central Asia to Tehran." width="896">
     </picture>
   </a>
 </div>
@@ -10,7 +10,7 @@
 <p align="center">
   <a href="https://asperlos.ir/">Website</a> &nbsp;·&nbsp;
   <a href="https://asperlos.ir/#services">Trading services</a> &nbsp;·&nbsp;
-  <a href="https://asperlos.ir/products/">Catalogue</a> &nbsp;·&nbsp;
+  <a href="https://asperlos.ir/about/">About</a> &nbsp;·&nbsp;
   <a href="https://asperlos.ir/journal/">Trade journal</a> &nbsp;·&nbsp;
   <a href="https://asperlos.ir/contact/">Contact</a> &nbsp;·&nbsp;
   <a href="https://asperlos.ir/fa/" lang="fa" dir="rtl">فارسی</a> &nbsp;·&nbsp;
@@ -41,14 +41,6 @@ We stay with each order from the first inquiry to delivery. Price, responsibilit
 3. **Agreement** — The goods, price, timing and delivery terms go into the contract.
 4. **Shipment** — We coordinate transport and prepare the shipment documents.
 5. **Delivery** — We coordinate handover at the destination named in the contract.
-
-## Catalogue examples
-
-Explore pulses, grains and dried fruit in the catalogue. You can also request a quote for other goods.
-
-| Pulses and grains | Dried fruit |
-| --- | --- |
-| [Green lentils](https://asperlos.ir/products/pulses/green-lentils/) · [Chickpeas](https://asperlos.ir/products/pulses/chickpeas/) · [Maize](https://asperlos.ir/products/pulses/corn/) | [Seedless raisins (Kishmish)](https://asperlos.ir/products/dried-fruit/seedless-raisins/) · [Seeded raisins](https://asperlos.ir/products/dried-fruit/seeded-raisins/) |
 
 ---
 
